@@ -6,7 +6,7 @@ WP Rig uses [BrowserSync](https://browsersync.io/) to enable synchronized browse
 
 In order to enable HTTPS with BrowserSync, you must supply a valid certificate and key with the Subject Alternative Name of `localhost`. Common Name has been deprecated since 2000 ([details](https://www.chromestatus.com/features/4981025180483584)).
 
-**FYI: The `npm run generateCert` feature is under development.**
+**FYI: The `npm run generateCert` feature is under development and only available on the v1.1 branch.**
 
 WP Rig can generate a key and certificate valid for `localhost` for you with the command `npm run generateCert`. The key and certificates will be saved as `BrowserSync/wp-rig-browser-sync-key.key`, `BrowserSync/wp-rig-browser-sync-root-cert.crt` and `BrowserSync/wp-rig-browser-sync-cert.crt` in the WP Rig theme directory.
 
