@@ -1,4 +1,4 @@
-Welcome to WP Rig!
+Welcome to WP Rig! Kenneth is here testing.
 
 WP Rig is an open source project built by the WordPress community for the WordPress community.
 
