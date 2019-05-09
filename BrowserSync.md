@@ -14,7 +14,9 @@ To use the generated key and certificate across multiple projects copy `BrowserS
 
 Then in future WP Rig projects you can simply set `https` to `true` and uncomment and update `keyPath` and `certPath` in `dev/config/themeConfig.js` with the paths of your existing key and certificate files rather than generating new ones for each project. Note that the certificate must be signed with an accompanying CA certificate and both certificates need to be trusted.
 
-If you leave `keyPath` and `certPath` commented out then the default paths of `BrowserSync/wp-rig-browser-sync-key.key` and `BrowserSync/wp-rig-browser-sync-cert.crt` in the WP Rig theme directory will be used. Once you have a key and certificate, create new config settings in `./config/config.json` as follows:
+Unless `keyPath` and `certPath` are explicitly defined, the default paths of `./BrowserSync/wp-rig-browser-sync-key.key` and `./BrowserSync/wp-rig-browser-sync-cert.crt` in the WP Rig theme directory will be used. 
+
+To use the default key and cert generated above, create new config settings in `./config/config.json` as follows:
 
 ```
 {
@@ -23,11 +25,6 @@ If you leave `keyPath` and `certPath` commented out then the default paths of `B
       "live": true,
       "proxyURL": 'localwprig.com',
       "bypassPort": '8181',
-
-      // To use HTTPS you need a cert/key
-      // Please see the README for instructions
-      // "keyPath": '/Users/you/certs/wprig/BrowserSync/wp-rig-browser-sync-key.key',
-      // "certPath": '/Users/you/certs/wprig/BrowserSync/wp-rig-browser-sync-cert.crt',
       "https": true
   }
 }
