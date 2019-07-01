@@ -45,3 +45,4 @@ Every once in a while, you should update your development theme with the latest 
 
 1. Update the latest upstream master branch (`git pull upstream master`).
 2. Merge in the latest upstream changes to your own project's master branch (`git merge upstream/master`).
+3. If any merge conflicts occur, you need to resolve them in order to complete the merge.
