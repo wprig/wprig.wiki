@@ -14,6 +14,6 @@ In VS Code, open Workspace Settings (Ctrl+, on Windows, CMD+, on Mac) and add th
   "editor.renderWhitespace": "all"
 }
 ```
-Make sure the path in `phpcs.composerJsonPath` points at the `composer.php` file in your WP Rig folder _relative to the open project folder_ in VS Code. So if you opened `users/documents/mysite/` as your project folder and your WP Rig theme sits in `wp-content/themes/mytheme/`, the value should be `./wp-content/themes/mytheme/composer.php`.
+Make sure the path in `phpcs.composerJsonPath` points at the `composer.php` file in your WP Rig folder _relative to the open project folder_ in VS Code. So if you opened `users/documents/mysite/` as your project folder and your WP Rig theme sits in `wp-content/themes/mytheme/`, the value should be `./wp-content/themes/mytheme/composer.json`.
 
 With PHPCS configured in VS Code you will see green or red squiggly lines under any PHP which does not match the WordPress Coding Standards, and hovering your mouse over the highlighted code will open a tooltip telling you why PHPCS flagged this piece of code.
