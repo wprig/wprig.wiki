@@ -196,7 +196,7 @@ $css_files = array(
 Each entry in the `$css_files` array must follow the same convention:
 ```php
 ‘wp-rig-[label]’ => array(
-  ‘file’ => ‘[filename].min.js’, // required
+  ‘file’ => ‘[filename].min.css’, // required
   ‘preload_callback’ => ‘[callback function or __return_true], // optional if file should be preloaded
   ‘global’ => true, // optional if file should be loaded in every template
 )
