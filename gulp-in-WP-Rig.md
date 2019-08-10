@@ -31,9 +31,10 @@ Available gulp tasks suitable to be run independently are:
 
 - `images`
 - `php`
-- `sassStyles`
 - `scripts`
 - `styles`
+- `editorStyles`
+
 
 Explanations of each gulp task are detailed in the next section of this article.
 
@@ -89,11 +90,9 @@ If gulp is being run in production mode then the optimized JavaScript files have
 
 If gulp is being run in production mode then the optimized CSS files have the WP Rig name replaced and are saved to the production directory, in addition to the steps above.
 
-### sassStyles.js
+### editorStyles.js
 
-`sassStyles.js` reads [sass](https://sass-lang.com/) source files, transpiles the files with [gulp-sass](https://www.npmjs.com/package/gulp-sass) and saves a minified version to the assets directory.
-
-If gulp is being run in production mode then the optimized CSS files have the WP Rig name replaced and are saved to the production directory, in addition to the steps above.
+`editorStyles.js` runs the same process as `styles.js`, except it used `editor-styles.css`, which is enqueued for the block editor in the WordPress admin. Styles placed here are ones necessary for the block editor but not the front-end of the site.
 
 ### translate.js
 
