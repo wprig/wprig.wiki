@@ -12,6 +12,6 @@ If you're familiar with Terminal, you can do the following:
 * Save and close the editor.
 * It will give you the opportunity to change the commit message. 
 * Save and close the editor again.
-* Then you have to force push the final, squashed commit: `git push -f origin`.
+* Then you have to force push the final, squashed commit: `git push --force-with-lease origin`.
 
 Squashing commits can be a tricky process but once you figure it out, it's really helpful and keeps our repo concise and clean.
