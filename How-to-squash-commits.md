@@ -2,7 +2,7 @@ When submitting a pull request to WP Rig, we ask that you squash your commits be
 
 Some applications that interact with git repos will provide a user interface for squashing. Refer to your application's document for more information.
 
-If you're familiar with Terminal, you can do the following:
+If you're using the Terminal, you can do the following:
 
 * Make sure your branch is up to date with the master branch.
 * Run `git rebase -i master`.
